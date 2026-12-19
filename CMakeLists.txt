@@ -84,6 +84,13 @@ if(ANDROID)
   return()
 endif()
 
+# NINTENDO SWITCH 2 (docs/SWITCH2.md): only the playable host, as a homebrew .nro. libounce's toolchain
+# ($DEVKITPRO/libounce/cmake/Switch2.cmake) sets NINTENDO_SWITCH2 as well as NINTENDO_SWITCH.
+if(NINTENDO_SWITCH2)
+  include(${CMAKE_CURRENT_SOURCE_DIR}/switch2/CMakeLists.cmake)
+  return()
+endif()
+
 # NINTENDO SWITCH (docs/SWITCH.md): only the playable host, as a homebrew .nro. devkitPro's toolchain
 # ($DEVKITPRO/cmake/Switch.cmake) sets NINTENDO_SWITCH.
 if(NINTENDO_SWITCH)

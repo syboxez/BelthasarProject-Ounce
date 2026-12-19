@@ -131,6 +131,8 @@ For experimental macOS support, see the [local app build guide](docs/MACOS.md).
   see the [Android guide](docs/ANDROID.md).
 - **Nintendo Switch (experimental):** devkitPro (devkitA64, libnx, switch-sdl2), built with CMake into a homebrew
   `.nro`; see the [Switch guide](docs/SWITCH.md).
+- **Nintendo Switch 2 (experimental):** the Switch 2 devkit (libounce, OunceVK, libkaihen) with devkitPro's
+  `switch-sdl2`, built with CMake into a homebrew `.nro`; see the [Switch 2 guide](docs/SWITCH2.md).
 - Your own ROM, as described above.
 - On Windows, clone into a short path (for example `C:\src\BelthasarProject`): under a long directory the compiler's
   paths exceed Windows' 260-character limit. The build tree (`<repository>\build`) may be at most 165 characters
