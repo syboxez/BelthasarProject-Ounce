@@ -10,6 +10,9 @@ Each entry is grouped by area, as the commit messages are (`battle:`, `field:`, 
 
 ## [Unreleased]
 
+### libounce support
+- Experimental Switch 2 support built off of the existing Switch 1 codebase
+
 ## [0.36.0-preview] - 2026-12-18
 
 The game data is made again: the extractor's files changed, so on its first start this version opens the setup by
